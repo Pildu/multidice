@@ -1,0 +1,52 @@
+# Build artifacts
+mod/build/
+mod/dist/data.win
+mod/dist/steam_appid.txt
+
+# Release packages
+dice-a-million-coop-v*.zip
+
+# UTMT tools — users fetch these themselves (see README)
+tools/
+
+# Local game logs (may contain player-specific paths / state)
+coop_log*.txt
+coop_mod*.log
+multidice_utmt*.log
+
+# Local launcher helpers written by build.sh coop mode
+/run_coop.bat
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code per-project state
+.claude/settings.local.json
+.claude/projects/
+.claude/todos/
+.claude/cache/
+.claude/shell-snapshots/
+.claude/statsig/
+.claude/memory/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (relay)
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Decompile dumps (only needed for development reference)
+dump/
+verify/
+verify_*/
